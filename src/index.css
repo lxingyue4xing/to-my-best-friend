@@ -1,0 +1,22 @@
+.birthday-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.birthday-page h1 {
+  font-size: 60px;
+  font-weight: 400;
+  color: #4b4035;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.birthday-page p {
+  font-size: 20px;
+  color: #75695b;
+  letter-spacing: 2px;
+}
